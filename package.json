@@ -1,0 +1,86 @@
+{
+  "name": "mastering-desk",
+  "productName": "Mastering Desk",
+  "version": "1.0.0",
+  "description": "Master an audio track: EQ, compression, saturation, stereo width, limiting, loudness targeting and WAV/MP3 export.",
+  "author": "Tim Patch",
+  "license": "MIT",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist:mac": "electron-builder --mac --publish never",
+    "dist:win": "electron-builder --win --publish never"
+  },
+  "dependencies": {
+    "lamejs": "1.2.1"
+  },
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.tpatchy.masteringdesk",
+    "productName": "Mastering Desk",
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*",
+      "package.json",
+      "!node_modules/lamejs/{testdata,doc,src,worker-example}/**",
+      "!node_modules/lamejs/*.{html,sh,xml,json}"
+    ],
+    "directories": {
+      "buildResources": "build",
+      "output": "dist"
+    },
+    "fileAssociations": [
+      {
+        "ext": [
+          "wav",
+          "aif",
+          "aiff",
+          "mp3",
+          "flac",
+          "m4a"
+        ],
+        "name": "Audio",
+        "role": "Viewer"
+      }
+    ],
+    "mac": {
+      "category": "public.app-category.music",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "universal"
+          ]
+        }
+      ],
+      "icon": "build/icon.png"
+    },
+    "dmg": {
+      "title": "Mastering Desk ${version}"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tpatchy/mastering-desk.git"
+  }
+}
