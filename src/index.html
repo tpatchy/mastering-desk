@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mastering Desk</title>
+<title>Masterer</title>
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:">
 <style>
 /* Plan: night studio console, fixed dark palette. Dominant deep graphite, support slate panels, one coral accent for "master" signal. */
@@ -33,7 +33,7 @@ header{border-bottom:1px solid var(--line);background:#111317}
 .fbtn:focus-within button{outline:2px solid var(--acc);outline-offset:2px}
 </style>
 <header><div class="wrap top">
-  <h1>Mastering desk</h1>
+  <h1>Masterer</h1>
   <div class="file">
     <span id="fname">Demo loop</span>
     <label class="fbtn"><button class="pri" tabindex="-1" type="button">Load a track</button><input id="file" type="file" accept="audio/*,.wav,.mp3,.flac,.aiff,.aif,.m4a,.ogg" aria-label="Load an audio file"></label>
@@ -500,7 +500,7 @@ async function loadBytes(name,ab){
  try{
   setStatus('Decoding '+name+'…');initCtx();
   const d=await ctx.decodeAudioData(ab);
-  stop();buf=stereoize(d);master=null;$('fname').textContent=name;baseName=name.replace(/\.[^.]+$/,'');document.title=name+' — Mastering Desk';
+  stop();buf=stereoize(d);master=null;$('fname').textContent=name;baseName=name.replace(/\.[^.]+$/,'');document.title=name+' — Masterer';
   resetStats();peaks();drawWave();setStatus('Loaded '+fmtT(buf.duration)+' at '+buf.sampleRate+' Hz. Press Play.');
   measureOrig();
  }catch(e){setStatus('Could not decode that file. Try WAV, AIFF, MP3, FLAC or M4A.',true)}

@@ -14,7 +14,7 @@ function createWindow() {
     minWidth: 760,
     minHeight: 600,
     backgroundColor: '#15171b',
-    title: 'Mastering Desk',
+    title: 'Masterer',
     webPreferences: {
       preload: path.join(__dirname, 'preload.js'),
       contextIsolation: true,

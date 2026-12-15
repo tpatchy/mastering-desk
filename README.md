@@ -1,4 +1,4 @@
-# Mastering Desk
+# Masterer
 
 A desktop mastering app for Mac and Windows. Load a track, shape it, A/B it against the original and export a finished master.
 

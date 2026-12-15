@@ -1,6 +1,6 @@
 {
-  "name": "mastering-desk",
-  "productName": "Mastering Desk",
+  "name": "masterer",
+  "productName": "Masterer",
   "version": "1.1.0",
   "description": "Master an audio track: EQ, compression, saturation, stereo width, limiting, loudness targeting and WAV/MP3 export.",
   "author": "Tim Patch",
@@ -19,8 +19,8 @@
     "electron-builder": "25.1.8"
   },
   "build": {
-    "appId": "com.tpatchy.masteringdesk",
-    "productName": "Mastering Desk",
+    "appId": "com.tpatchy.masterer",
+    "productName": "Masterer",
     "files": [
       "main.js",
       "preload.js",
@@ -60,7 +60,7 @@
       "icon": "build/icon.png"
     },
     "dmg": {
-      "title": "Mastering Desk ${version}"
+      "title": "Masterer ${version}"
     },
     "win": {
       "target": [
