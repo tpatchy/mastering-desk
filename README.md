@@ -25,12 +25,12 @@ npm start
 
 Installers are built by GitHub Actions (`.github/workflows/build.yml`):
 
-- **Push a tag** such as `v1.0.0` → builds the Mac `.dmg` (universal: Apple Silicon + Intel) and Windows `.exe` installer, and attaches both to a GitHub Release.
+- **Push a tag** such as `v1.1.0` → builds the Mac `.dmg` (universal: Apple Silicon + Intel) and Windows `.exe` installer, and attaches both to a GitHub Release.
 - Or open **Actions → Build installers → Run workflow** to build without releasing; the files appear under the run's *Artifacts*.
 
 ```
-git tag v1.0.0
-git push origin v1.0.0
+git tag v1.1.0
+git push origin v1.1.0
 ```
 
 Locally: `npm run dist:mac` on a Mac, `npm run dist:win` on Windows. Output goes to `dist/`.

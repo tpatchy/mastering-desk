@@ -1,7 +1,7 @@
 {
   "name": "mastering-desk",
   "productName": "Mastering Desk",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Master an audio track: EQ, compression, saturation, stereo width, limiting, loudness targeting and WAV/MP3 export.",
   "author": "Tim Patch",
   "license": "MIT",
