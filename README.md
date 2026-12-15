@@ -2,8 +2,11 @@
 
 A desktop mastering app for Mac and Windows. Load a track, shape it, A/B it against the original and export a finished master.
 
-**Chain:** input trim & high-pass → 4-band EQ → compressor → saturation → stereo width → limiter (hard ceiling)
+**Chain:** input trim → high-pass & 4-band EQ → compressor → saturation → stereo width → limiter (hard ceiling)
 
+- Drag-the-dots EQ over the live spectrum, with EQ presets and matching sliders alongside
+- Compressor with a live curve, draggable threshold and ratio, and its own presets
+- Plain-English tips for every control (turn off with **Show tips**)
 - Level-matched A/B (press **B**), live spectrum with EQ curve, peak / loudness / gain-reduction meters
 - Integrated loudness (BS.1770, K-weighted, gated) and estimated true peak
 - **Auto-gain to target** (−14 Spotify/YouTube, −16 Apple, −11, −9, −18)
